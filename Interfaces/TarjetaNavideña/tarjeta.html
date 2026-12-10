@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navidad IES Enrique Tierno Galván</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="tarjeta.css">
+</head>
+<body>
+    <!-- Paisaje animado del Polo Norte con montañas y renos con regalos -->
+    <div class="polo-norte" aria-hidden="true">
+        <div class="aurora"></div>
+
+        <svg class="montanas-svg" viewBox="0 0 1440 520" preserveAspectRatio="none">
+            <!-- Montañas lejanas -->
+            <path class="montana-lejana" d="M0 320 L210 155 L420 295 L660 120 L920 285 L1180 145 L1440 275 L1440 520 L0 520 Z"></path>
+            <!-- Picos nevados lejanos -->
+            <polygon class="nieve-pico" points="210,155 162,192 195,186 210,202 226,184 258,192"></polygon>
+            <polygon class="nieve-pico" points="660,120 600,165 640,158 660,178 682,156 720,165"></polygon>
+            <polygon class="nieve-pico" points="1180,145 1132,182 1165,176 1180,194 1196,174 1228,182"></polygon>
+
+            <!-- Montañas cercanas -->
+            <path class="montana-cercana" d="M0 370 L290 190 L560 355 L860 175 L1150 340 L1440 205 L1440 520 L0 520 Z"></path>
+            <!-- Picos nevados cercanos -->
+            <polygon class="nieve-pico-fuerte" points="290,190 232,236 270,228 290,248 312,226 348,236"></polygon>
+            <polygon class="nieve-pico-fuerte" points="860,175 796,225 838,216 860,238 884,214 924,225"></polygon>
+            <polygon class="nieve-pico-fuerte" points="1150,340 1105,368 1135,363 1150,377 1166,362 1195,368"></polygon>
+
+            <!-- Suelo nevado del Polo Norte -->
+            <path class="suelo-nieve" d="M0 395 Q360 365 720 398 T1440 385 L1440 520 L0 520 Z"></path>
+        </svg>
+
+        <div class="caravana-renos">
+            <svg class="renos-svg" viewBox="0 0 420 130" width="380" height="118">
+                <g class="trineo">
+                    <path d="M25 104 L145 104 Q160 104 164 88" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round"></path>
+                    <line x1="48" y1="86" x2="48" y2="104" stroke="#ffd166" stroke-width="3.5"></line>
+                    <line x1="126" y1="86" x2="126" y2="104" stroke="#ffd166" stroke-width="3.5"></line>
+                    <!-- Cuerpo del trineo -->
+                    <path d="M22 62 L142 62 L130 88 L38 88 Q24 88 22 62 Z" fill="#b92b27" stroke="#ffd166" stroke-width="2"></path>
+                    <!-- Regalos en el trineo -->
+                    <rect x="36" y="40" width="24" height="22" rx="3" fill="#ffd166" stroke="#8f1d1a" stroke-width="1.5"></rect>
+                    <line x1="48" y1="40" x2="48" y2="62" stroke="#b92b27" stroke-width="3"></line>
+
+                    <rect x="65" y="32" width="28" height="30" rx="3" fill="#2ec4b6" stroke="#112546" stroke-width="1.5"></rect>
+                    <line x1="79" y1="32" x2="79" y2="62" stroke="#ffd166" stroke-width="3"></line>
+                    <line x1="65" y1="47" x2="93" y2="47" stroke="#ffd166" stroke-width="3"></line>
+
+                    <rect x="98" y="42" width="24" height="20" rx="3" fill="#ff9f1c" stroke="#112546" stroke-width="1.5"></rect>
+                    <line x1="110" y1="42" x2="110" y2="62" stroke="#ffffff" stroke-width="2.5"></line>
+                </g>
+
+                <line x1="142" y1="70" x2="215" y2="66" stroke="#ffd166" stroke-width="1.8" stroke-dasharray="4 2"></line>
+                <line x1="255" y1="64" x2="325" y2="58" stroke="#ffd166" stroke-width="1.8" stroke-dasharray="4 2"></line>
+
+                <g class="reno reno-1" transform="translate(210, 44)">
+                    <rect x="14" y="8" width="16" height="14" rx="2" fill="#e63946" stroke="#ffd166" stroke-width="1.2"></rect>
+                    <line x1="22" y1="8" x2="22" y2="22" stroke="#ffd166" stroke-width="2"></line>
+                    <ellipse cx="22" cy="30" rx="18" ry="10" fill="#8d5524"></ellipse>
+                    <line x1="10" y1="38" x2="6" y2="56" stroke="#6f3f18" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="17" y1="39" x2="17" y2="56" stroke="#6f3f18" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="30" y1="39" x2="32" y2="56" stroke="#6f3f18" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="36" y1="37" x2="42" y2="54" stroke="#6f3f18" stroke-width="3.5" stroke-linecap="round"></line>
+                    <path d="M36 26 L47 16 L56 19" fill="none" stroke="#8d5524" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <circle cx="58" cy="20" r="3.2" fill="#ff2a2a"></circle>
+                    <path d="M46 14 L43 3 M43 8 L38 5 M43 7 L47 4" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M50 14 L52 4 M52 9 L57 6" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"></path>
+                </g>
+
+                <g class="reno reno-2" transform="translate(320, 38)">
+                    <rect x="14" y="8" width="16" height="14" rx="2" fill="#ffd166" stroke="#b92b27" stroke-width="1.2"></rect>
+                    <line x1="22" y1="8" x2="22" y2="22" stroke="#b92b27" stroke-width="2"></line>
+                    <ellipse cx="22" cy="30" rx="18" ry="10" fill="#7c471b"></ellipse>
+                    <line x1="10" y1="38" x2="5" y2="56" stroke="#5e3310" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="17" y1="39" x2="18" y2="56" stroke="#5e3310" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="30" y1="39" x2="33" y2="56" stroke="#5e3310" stroke-width="3.5" stroke-linecap="round"></line>
+                    <line x1="36" y1="37" x2="43" y2="53" stroke="#5e3310" stroke-width="3.5" stroke-linecap="round"></line>
+                    <path d="M36 26 L47 16 L56 19" fill="none" stroke="#7c471b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <circle cx="58" cy="20" r="3.2" fill="#ff2a2a"></circle>
+                    <path d="M46 14 L43 3 M43 8 L38 5 M43 7 L47 4" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"></path>
+                    <path d="M50 14 L52 4 M52 9 L57 6" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"></path>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <div class="nieve"></div>
+
+    <div class="tapa" id="tapa">
+        <div class="sobre-4-solapas" id="sobre-4-solapas">
+            <div class="sobre-base">
+                <div class="sello-postal">2027</div>
+                <p class="tapa-sub">IES Enrique Tierno Galván</p>
+                <h2>Tienes una felicitación navideña</h2>
+                <button type="button" id="boton-abrir">Abrir postal</button>
+            </div>
+
+            <div class="solapa solapa-arriba" aria-hidden="true"></div>
+            <div class="solapa solapa-derecha" aria-hidden="true"></div>
+            <div class="solapa solapa-abajo" aria-hidden="true"></div>
+            <div class="solapa solapa-izquierda" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <main class="tarjeta">
+        <div class="contenido">
+            <section class="mensaje">
+                <span class="badge rounded-pill badge-edicion mb-2">Edición Especial · 2026–2027</span>
+                <h1 id="titulo-postal">¡FELIZ NAVIDAD!</h1>
+                <hr>
+                <p id="texto-principal">
+                    De parte del IES Enrique Tierno Galván os deseamos unas felices fiestas y un próspero 2027.
+                </p>
+                <p class="firma" id="texto-firma">
+                    Alumnado, profesorado y personal del centro, gracias por un año compartido.
+                </p>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2 mt-4" role="group" aria-label="Tipo de dedicatoria">
+                    <button type="button" class="btn btn-sm btn-dorado active" data-modo="general">General</button>
+                    <button type="button" class="btn btn-sm btn-outline-dorado" data-modo="clase">Compañeros/as</button>
+                    <button type="button" class="btn btn-sm btn-outline-dorado" data-modo="docentes">Profesorado</button>
+                    <button type="button" class="btn btn-sm btn-outline-light ms-sm-2" id="boton-cerrar">Cerrar sobre</button>
+                </div>
+            </section>
+
+            <aside class="panel-detalles" aria-label="Detalles navideños">
+                <div class="mini-card">
+                    <span class="mini-icono">✦</span>
+                    <div>
+                        <h3>Nuevo año</h3>
+                        <p>Retos, código y buenos momentos en 2027.</p>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <span class="mini-icono">❄</span>
+                    <div>
+                        <h3>Comunidad</h3>
+                        <p>San Fermín · Madrid</p>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <span class="mini-icono">★</span>
+                    <div>
+                        <h3>Felices fiestas</h3>
+                        <p>Descanso merecido y energía recargada.</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="tarjeta.js"></script>
+</body>
+</html>
