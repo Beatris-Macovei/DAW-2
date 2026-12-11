@@ -109,7 +109,7 @@ EN LA GRAFICA SI ES q* OCUPA UN UMBRAL DE RENTABILIDAD
 formula (abajo en la pagina)
 -q* (umbral de rentabilidad) = Cf (costes fijos) / (p (precio) - Cvu(Coste variable unitario))
 
-Ejercicio de ejemplo:
+Ejercicio de ejemplo: (NO TERMINADO)
 Una empresa ingresa al año 300.000€ como resultado de 500 ventas de un producto. La empresa tiene los siguientes costes: Alquiler 1.000€ al mes, Materias primas 50.000€ al año, Telefonia (tarifa plana) 100€ al mes,
 Suministros 120€ al mes de los cuales el 20% son Costes Fijos (CF), Salarios y Seguridad Social 70.000€ al año de los cuales el 10% es a comision.
 
@@ -123,6 +123,39 @@ Suministros 120 al mes = 1.440 al año (288€ Coste Fijo y 1.152€ Coste Varia
 Materias primas 50.000€ al año (5.000€ Coste Fijo y 45.000€ Coste Variable) 
 Salarios y Seguridad Social 70.000€ al año
 
+FALTAN EJERCICIO 2 Y 3. (PEDIRLOSSS)
+
+Ejercicio 4.
+Una empresa al año 800.000€ como resultado de la venta de 40.000 unidades de producto, la empresa tiene los siguientes costes: Hipoteca con interes variable 900€/mes, salarios y seguridad social 120.000€/año, materias primas 240.000€/año,
+suministros 720€/mes de los cuales el 5% son Costes Fijos, amortizacion de maquinaria valorada en 600.000€ que se espera ser utilizada durante 5 años y que por los cuales despues recibiremos 100.000€ umb. rentabilidad y año.
+
+
+TEORIA PARA EL EJERCICIO:
+
+La amortizacion es un coste que consiste en cubrir la perdida de valor de aquellos recursos que son imprescindibles para la actividad de la empresa.
+Amortizacion lineal = (Valor de mercado - Valor residual) / Vida util
+
+Hipoteca = 900 al mes = 10.800 al año (Coste Fijo)
+Salarios y seguridad social = 120.000 al año (Costes Fijos)
+Materias primas 240.000 al año (Coste variable)
+Suministros 720 al mes = 8.640 al año (432 Coste Fijo y 8208 Coste variable)
+
+Amortizacion: (Valor de mercado - Valor residual) / Vida util == (600.000 - 100.000) / 5 == 100.000
+
+-q* = Cf / (p - Cvu)
+
+p = Ingresos / q (cantidad) == 800.000 / 40.000 == 20
+
+Cf == 10.800 + 120.000 + 432 == 131.232
+
+Cvu total = 240.000 + 8.208 = 248.208
+
+CVu = 248.208 / 40.000 = 6,2052
+
+-q* = 131.232 / (20 - 6,20) == -q* = 9.509,5
+
+
+Dias = 
 
 
 
@@ -134,3 +167,14 @@ Salarios y Seguridad Social 70.000€ al año
 
 
 
+
+
+
+
+
+
+
+
+
+
+$$\text{Días} = \frac{16.762,26}{40.000} \times 365 \approx 152,96\text{ días}$$
